@@ -1,0 +1,10 @@
+{
+    "video_root": "data/videos",
+    "train_img_root": "outputs/full_images",
+    "val_img_root": "outputs/val_images",
+    "meta_info": "data/opendv_metadata.json",
+    "num_workers": 2,
+    "frame_rate": 10,
+    "exception_file": "outputs/vid2img_exceptions.txt",
+    "finish_log": "outputs/vid2img_finished.txt"
+}

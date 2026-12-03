@@ -1,0 +1,9 @@
+{
+    "root": "data/videos",
+    "video_list": "data/opendv_metadata.json",
+    "method": "yt-dlp",
+    "format": "bestvideo[height>=720,height<=1080]/best[height>=720,height<=1080]/bestvideo[height>=720]/best[height>=720]",
+    "format_for_ytdlp": "bv*[height<=?1080][height>=720]/b*[height<=?1080][height>=720]",
+    "num_workers": 2,
+    "exception_file": "outputs/download_exceptions.txt"
+}

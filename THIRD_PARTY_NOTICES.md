@@ -1,0 +1,10 @@
+# Third-party notices
+
+The root [MIT license](LICENSE) applies to project-owned code. The earlier Unlicense is retained in licenses/Original-Unlicense.txt. The combined distribution includes GPLv3-or-later pySLAM code, whose applicable GPL terms continue to govern the combined work. The distribution also contains the following components, which retain their own license terms and notices.
+
+- **pySLAM** by Luigi Freda, copyright 2016–present, is vendored in `video_pose_dataset/utils/pyslam/`. Its source headers specify GNU GPL version 3 or later. This copy adapts the visual-odometry code for local video input and a CPU-only workflow. The calibration pattern PDF is included unchanged. [Upstream source and license](https://github.com/luigifreda/pyslam/blob/master/LICENSE) · [Bundled GPL text](licenses/GPL-3.0.txt)
+- **DriveAGI / GenAD** by OpenDriveLab supplied the OpenDV metadata processing, download, and frame-extraction code adapted in `scripts/meta_preprocess.py`, `scripts/youtube_download.py`, `scripts/video2img.py`, and `utils/frame_extraction.py` under `video_pose_dataset/`. The code retains its Apache-2.0 terms. The upstream video metadata and footage have separate terms. [Upstream source](https://github.com/OpenDriveLab/DriveAGI/tree/main/opendv) · [Bundled Apache license](licenses/Apache-2.0.txt)
+- **general-navigation** by Aditya, copyright 2024, is credited in the camera and trajectory utilities. [Source at the referenced commit](https://github.com/AdityaNG/general-navigation/blob/306fd4eed07a54b0fbc5b6df0ecd1dc78f8ba497/general_navigation/models/model_utils.py) · [Bundled MIT license](licenses/general-navigation-LICENSE.txt)
+- **socc_plotter** by Aditya Nalgunda Ganesh, copyright 2024, is credited in the camera utilities. [Source at the referenced commit](https://github.com/AdityaNG/socc_plotter/blob/2fda52641d2353e56b4f8fd280e789105981ff1b/socc_plotter/socc.py) · [Bundled MIT license](licenses/socc-plotter-LICENSE.txt)
+
+The bundled code retains its source-level credits. Any dataset or footage used with this toolkit remains governed by its own terms.

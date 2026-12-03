@@ -1,0 +1,9 @@
+# .pre-commit-config.yaml
+repos:
+  - repo: local
+    hooks:
+      - id: make-test
+        name: Run tests with make
+        entry: make test
+        language: system
+        types: [python]

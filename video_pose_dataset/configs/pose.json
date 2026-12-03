@@ -1,0 +1,10 @@
+{
+    "video_root": "data/videos",
+    "train_pose_root": "outputs/full_pose",
+    "val_pose_root": "outputs/val_pose",
+    "meta_info": "data/opendv_metadata.json",
+    "num_workers": 2,
+    "frame_rate": 10,
+    "exception_file": "outputs/pose_exceptions.txt",
+    "finish_log": "outputs/pose_finished.txt"
+}
