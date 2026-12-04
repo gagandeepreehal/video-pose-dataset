@@ -1,0 +1,11 @@
+{
+    "root": "data/videos",
+    "video_list": "data/opendv_metadata.json",
+    "frame_rate": 10,
+    "train_img_root": "outputs/full_images",
+    "val_img_root": "outputs/val_images",
+    "train_pose_root": "outputs/full_pose",
+    "val_pose_root": "outputs/val_pose",
+    "train_infer_root": "outputs/full_infer",
+    "val_infer_root": "outputs/val_infer"
+}

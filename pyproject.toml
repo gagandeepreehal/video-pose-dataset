@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-pose-dataset"
+dynamic = ["version"]
+description = "Extract frames and estimate relative camera poses from local videos."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-or-later AND MIT AND Apache-2.0"
+license-files = ["LICENSE", "LICENSE-MIT", "licenses/*.txt", "THIRD_PARTY_NOTICES.md"]
+authors = [{name = "Aditya Nalgunda Ganesh"}]
+dependencies = [
+    "numpy>=1.24",
+    "opencv-contrib-python>=4.8",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "tqdm>=4.66",
+    "termcolor>=2.3",
+    "pillow>=10",
+    "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+train = [
+    "torch>=2",
+    "torchvision",
+    "pytorch-lightning>=2",
+    "tensorboard",
+    "wandb",
+    "pandas",
+    "imageio",
+    "fastdtw",
+]
+download = ["yt-dlp", "pandas"]
+decord = ["decord"]
+
+[project.scripts]
+video-pose-dataset = "video_pose_dataset.cli:main"
+video_pose_dataset = "video_pose_dataset.cli:main"
+
+[project.urls]
+Repository = "https://github.com/gagandeepreehal/video-pose-dataset"
+
+[tool.setuptools.dynamic]
+version = {file = "video_pose_dataset/VERSION"}
+
+[tool.setuptools.packages.find]
+include = ["video_pose_dataset*"]
+
+[tool.setuptools.package-data]
+video_pose_dataset = [
+    "VERSION",
+    "configs/*.json",
+    "utils/pyslam/config.ini",
+    "utils/pyslam/settings/*.yaml",
+    "utils/pyslam/calibration/calib_pattern.pdf",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
